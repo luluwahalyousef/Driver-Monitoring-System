@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+data/
+runs/
+*.zip
+models/*.pt
+!models/README.md
+

@@ -1,0 +1,7 @@
+Class,TP,Unmatched ground truth,Unmatched predictions,Most confused with
+Open Eye,1056,45,109,Closed Eye (12)
+Closed Eye,240,34,70,Open Eye (29)
+Cigarette,749,222,189,Phone (4)
+Phone,233,7,36,None
+Seatbelt,413,32,54,None
+

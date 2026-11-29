@@ -1,0 +1,4 @@
+Split,Images,Precision,Recall,F1 (macro class average),mAP@0.50,mAP@0.50-0.95
+Validation,2389,0.9025,0.8697,0.8851,0.9215,0.6469
+Test,1538,0.8923,0.8580,0.8729,0.9095,0.6589
+
