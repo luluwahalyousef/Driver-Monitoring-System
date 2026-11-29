@@ -8,4 +8,5 @@ runs/
 *.zip
 models/*.pt
 !models/README.md
+!models/best.pt
 

@@ -1,6 +1,8 @@
 # Model checkpoint
 
-Place the original project checkpoint, `best.pt`, in this directory. The notebook will use it without retraining. The original checkpoint is approximately 6.19 MiB and was produced by the team's 30-epoch YOLOv8n training run.
+This private repository includes the original project checkpoint, [`best.pt`](best.pt), from the team's 30-epoch YOLOv8n training run. The notebook loads these weights without retraining.
 
-Weights are not automatically redistributed. Use the checkpoint from the original team project and confirm that redistribution is permitted before making it public.
+- Original size: 6,487,466 bytes (approximately 6.19 MiB)
+- SHA-256: `d08ba2f76a8083ff09d157dbfae40e1b1cd014a0e9795567c8a1b4878aa92d60`
 
+The downloaded file's Git blob hash was verified before upload. No checkpoint modification or new training was performed. Confirm the team's agreement and applicable licensing before publishing or redistributing the weights publicly.

@@ -38,7 +38,7 @@ data/DMS_Dataset_Clean/
 models/best.pt
 ```
 
-Use the group's previously trained `best.pt` checkpoint in `models/` if it is not included with your copy. The notebook deliberately performs evaluation rather than retraining.
+The group's original trained checkpoint is included at [`models/best.pt`](models/best.pt) in this private repository. The notebook deliberately performs evaluation rather than retraining.
 
 ## Getting started
 
